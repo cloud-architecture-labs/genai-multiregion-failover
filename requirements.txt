@@ -1,0 +1,9 @@
+# ==============================================================================
+# VERTEX AI MULTI-REGION ROUTING DEPENDENCIES
+# ==============================================================================
+
+# Modern Vertex AI SDK (Required >= 0.8.0 for precise Multi-Region Endpoint routing)
+google-genai>=0.8.0
+
+# Legacy Vertex AI SDK (Included for foundational environment compatibility)
+google-cloud-aiplatform>=1.44.0
